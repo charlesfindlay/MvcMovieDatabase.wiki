@@ -1,0 +1,3 @@
+The get and set allow us to retrieve and assign values to those fields for each entry in the database.
+
+Dbcontext creates an interface for the database and the method movie to exchange data. Maybe. I think...
